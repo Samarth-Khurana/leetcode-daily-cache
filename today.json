@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-24",
-  "link": "https://leetcode.com/problems/bulb-switcher/",
-  "title": "Bulb Switcher",
-  "difficulty": "Medium",
+  "date": "2026-12-27",
+  "link": "https://leetcode.com/problems/traffic-signal-color/",
+  "title": "Traffic Signal Color",
+  "difficulty": "Easy",
   "topicTags": [
     "Math",
-    "Brainteaser"
+    "String",
+    "Simulation"
   ],
-  "content": "<p>There are <code>n</code> bulbs that are initially off. You first turn on all the bulbs, then&nbsp;you turn off every second bulb.</p>\n\n<p>On the third round, you toggle every third bulb (turning on if it&#39;s off or turning off if it&#39;s on). For the <code>i<sup>th</sup></code> round, you toggle every <code>i</code> bulb. For the <code>n<sup>th</sup></code> round, you only toggle the last bulb.</p>\n\n<p>Return <em>the number of bulbs that are on after <code>n</code> rounds</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/11/05/bulb.jpg\" style=\"width: 421px; height: 321px;\" />\n<pre>\n<strong>Input:</strong> n = 3\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> At first, the three bulbs are [off, off, off].\nAfter the first round, the three bulbs are [on, on, on].\nAfter the second round, the three bulbs are [on, off, on].\nAfter the third round, the three bulbs are [on, off, off]. \nSo you should return 1 because there is only one bulb is on.</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 0\n<strong>Output:</strong> 0\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 1\n<strong>Output:</strong> 1\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= n &lt;= 10<sup>9</sup></code></li>\n</ul>\n"
+  "content": "<p>You are given an integer <code>timer</code> representing the remaining time (in seconds) on a traffic signal.</p>\n\n<p>The signal follows these rules:</p>\n\n<ul>\n\t<li>If <code>timer == 0</code>, the signal is <code>&quot;Green&quot;</code></li>\n\t<li>If <code>timer == 30</code>, the signal is <code>&quot;Orange&quot;</code></li>\n\t<li>If <code>30 &lt; timer &lt;= 90</code>, the signal is <code>&quot;Red&quot;</code></li>\n</ul>\n\n<p>Return the current state of the signal. If none of the above conditions are met, return <code>&quot;Invalid&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 60</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Red&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 60</code>, and <code>30 &lt; timer &lt;= 90</code>, the answer is <code>&quot;Red&quot;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 5</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Invalid&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 5</code>, it does not satisfy any of the given conditions, the answer is <code>&quot;Invalid&quot;</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= timer &lt;= 1000</code></li>\n</ul>\n"
 }
